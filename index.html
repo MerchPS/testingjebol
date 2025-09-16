@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cloud Storage Enchanted++</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="app">
+    <h1>Cloud Storage Enchanted++</h1>
+    <div id="auth">
+      <h2>Register</h2>
+      <input id="regId" placeholder="ID">
+      <input id="regPass" type="password" placeholder="Password">
+      <button onclick="register()">Register</button>
+
+      <h2>Login</h2>
+      <input id="loginId" placeholder="ID">
+      <input id="loginPass" type="password" placeholder="Password">
+      <button onclick="login()">Login</button>
+    </div>
+
+    <div id="dashboard" style="display:none;">
+      <h2>Welcome <span id="userId"></span></h2>
+      <button onclick="checkAuth()">Check Auth</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
